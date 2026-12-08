@@ -41,8 +41,8 @@ function App() {
   return (
     <div className="App">
       {
-        tweetsArray.map( tweet =>
-            <Tweet tweet={tweet}/>
+        tweetsArray.map( (tweet, index) =>
+            <Tweet key={index} tweet={tweet}/>
         )
       }
 
