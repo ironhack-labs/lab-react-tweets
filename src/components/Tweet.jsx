@@ -1,4 +1,5 @@
 import ProfileImage from "./ProfileImage";
+import Timestamp from "./Timestamp";
 import User from "./User";
 function Tweet(props) {
   return (
@@ -12,7 +13,7 @@ function Tweet(props) {
             <User handle={props.tweet.user.handle} />
           </span>
 
-          <span className="timestamp">{props.tweet.timestamp}</span>
+          <Timestamp time={props.tweet.timestamp} />
         </div>
 
         <p className="message">{props.tweet.message}</p>
