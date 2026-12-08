@@ -3,23 +3,18 @@ import Message from "./Message";
 import ProfileImage from "./ProfileImage";
 import Timestamp from "./Timestamp";
 import User from "./User";
-function Tweet(props) {
+
+function Tweet({ tweet }) {
+  const { user, timestamp, message } = tweet;
   return (
     <div className="tweet">
-      <ProfileImage image={props.tweet.user.image} />
-
+      <ProfileImage image={user.image} />
       <div className="body">
         <div className="top">
-          <span className="user">
-            <User name={props.tweet.user.name} />
-            <User handle={props.tweet.user.handle} />
-          </span>
-
-          <Timestamp time={props.tweet.timestamp} />
+          <User name={user.name} handle={user.handle} />
+          <Timestamp time={timestamp} />
         </div>
-
-        <Message message={props.tweet.message} />
-
+        <Message message={message} />
         <Actions />
       </div>
 
