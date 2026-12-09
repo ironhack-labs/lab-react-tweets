@@ -1,5 +1,6 @@
-function ProfileImage(props) {
-  return <img src={props.image} className="profile" alt="profile" />;
+function ProfileImage(tweet) {
+  const { image } = tweet;
+  return <img src={image} className="profile" alt="profile" />;
 }
 
 export default ProfileImage;

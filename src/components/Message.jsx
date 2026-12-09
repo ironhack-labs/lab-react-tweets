@@ -1,5 +1,6 @@
-function Message(props) {
-  return <p className="message">{props.message}</p>;
+function Message(tweet) {
+  const { message } = tweet;
+  return <p className="message">{message}</p>;
 }
 
 export default Message;

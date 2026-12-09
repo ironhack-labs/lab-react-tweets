@@ -1,5 +1,6 @@
-function Timestamp(props) {
-  return <span className="timestamp">{props.time}</span>;
+function Timestamp(tweet) {
+  const { time } = tweet;
+  return <span className="timestamp">{time}</span>;
 }
 
 export default Timestamp;
