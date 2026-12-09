@@ -1,6 +1,3 @@
-function Timestamp(tweet) {
-  const { time } = tweet;
+export default function Timestamp({ time }) {
   return <span className="timestamp">{time}</span>;
 }
-
-export default Timestamp;

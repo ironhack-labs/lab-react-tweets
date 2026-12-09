@@ -1,6 +1,3 @@
-function Message(tweet) {
-  const { message } = tweet;
+export default function Message({ message }) {
   return <p className="message">{message}</p>;
 }
-
-export default Message;

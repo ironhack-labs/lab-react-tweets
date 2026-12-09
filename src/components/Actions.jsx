@@ -1,4 +1,4 @@
-function Actions() {
+export default function Actions() {
   return (
     <div className="actions">
       <i className="far fa-comment" data-testid="comment-icon"></i>
@@ -8,5 +8,3 @@ function Actions() {
     </div>
   );
 }
-
-export default Actions;

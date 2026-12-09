@@ -1,5 +1,4 @@
-function User(tweet) {
-  const { name, handle } = tweet;
+export default function User({ name, handle }) {
   return (
     <span className="user">
       <span className="name">{name}</span>
@@ -7,5 +6,3 @@ function User(tweet) {
     </span>
   );
 }
-
-export default User;
