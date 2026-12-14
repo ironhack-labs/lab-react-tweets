@@ -50,6 +50,7 @@ button {
 button:hover {
   border-color: #646cff;
 }
+
 button:focus,
 button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
@@ -135,3 +136,4 @@ button:focus-visible {
   color: #536471;
   margin: 0 auto;
 }
+
